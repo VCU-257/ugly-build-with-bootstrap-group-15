@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Homepage</title>
+  <title>Shopping Homepage</title>
 
   <!-- Bootstrap 5 CSS -->
   <link
@@ -16,11 +16,8 @@
   <!-- Navbar -->
   <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
     <div class="container-fluid">
-      
-      <!-- Logo / Brand -->
       <a class="navbar-brand" href="#">Logo/Name</a>
 
-      <!-- Mobile Toggle Button -->
       <button
         class="navbar-toggler"
         type="button"
@@ -33,10 +30,8 @@
         <span class="navbar-toggler-icon"></span>
       </button>
 
-      <!-- Collapsible Navbar Content -->
       <div class="collapse navbar-collapse" id="mainNavbar">
-        
-        <!-- Search Form -->
+        <!-- Search -->
         <form class="d-flex mx-lg-auto my-2 my-lg-0" role="search">
           <input
             class="form-control me-2"
@@ -47,10 +42,10 @@
           <button class="btn btn-light" type="submit">Search</button>
         </form>
 
-        <!-- Navigation Links -->
+        <!-- Links -->
         <ul class="navbar-nav ms-lg-auto mb-2 mb-lg-0">
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="#">Home</a>
+            <a class="nav-link active" href="#">Home</a>
           </li>
           <li class="nav-item">
             <a class="nav-link" href="#">Notifications</a>
@@ -66,7 +61,136 @@
     </div>
   </nav>
 
-  <!-- Bootstrap 5 JS -->
+  <!-- Main Content -->
+  <div class="container my-4">
+
+    <!-- Categories -->
+    <section class="mb-5">
+      <h2 class="h4 mb-3">Categories</h2>
+      <div class="row g-3">
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="card">
+            <div class="card-body text-center">
+              <button class="btn btn-outline-primary w-100">Category 1</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="card">
+            <div class="card-body text-center">
+              <button class="btn btn-outline-primary w-100">Category 2</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="card">
+            <div class="card-body text-center">
+              <button class="btn btn-outline-primary w-100">Category 3</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="card">
+            <div class="card-body text-center">
+              <button class="btn btn-outline-primary w-100">Category 4</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <div class="card">
+            <div class="card-body text-center">
+              <button class="btn btn-outline-primary w-100">Category 5</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Top Listings -->
+    <section class="mb-5">
+      <h2 class="h4 mb-3">Top Listings</h2>
+      <div class="row g-3">
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100">
+            <img
+              src="https://via.placeholder.com/300x200"
+              class="card-img-top"
+              alt="Product 1"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Product 1</h5>
+              <p class="card-text">$19.99</p>
+              <a href="#" class="btn btn-primary">View Listing</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100">
+            <img
+              src="https://via.placeholder.com/300x200"
+              class="card-img-top"
+              alt="Product 2"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Product 2</h5>
+              <p class="card-text">$24.99</p>
+              <a href="#" class="btn btn-primary">View Listing</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100">
+            <img
+              src="https://via.placeholder.com/300x200"
+              class="card-img-top"
+              alt="Product 3"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Product 3</h5>
+              <p class="card-text">$29.99</p>
+              <a href="#" class="btn btn-primary">View Listing</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-6 col-lg-3">
+          <div class="card h-100">
+            <img
+              src="https://via.placeholder.com/300x200"
+              class="card-img-top"
+              alt="Product 4"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Product 4</h5>
+              <p class="card-text">$34.99</p>
+              <a href="#" class="btn btn-primary">View Listing</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Footer Buttons -->
+  <footer class="border-top py-4">
+    <div class="container text-center">
+      <div class="d-flex flex-wrap justify-content-center gap-2">
+        <a href="#" class="btn btn-outline-secondary">Help</a>
+        <a href="#" class="btn btn-outline-secondary">Contact</a>
+        <a href="#" class="btn btn-outline-secondary">About</a>
+        <a href="#" class="btn btn-outline-secondary">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
   <script
     src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
   </script>
