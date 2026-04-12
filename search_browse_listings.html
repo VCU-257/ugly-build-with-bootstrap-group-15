@@ -55,7 +55,7 @@
 
   <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
     <div class="container-fluid">
-      <a class="navbar-brand" href="Homescreen.html">GearHub</a>
+      <a class="navbar-brand" href="index.html">GearHub</a>
       <button
         class="navbar-toggler"
         type="button"
@@ -69,17 +69,12 @@
       </button>
       <div class="collapse navbar-collapse" id="mainNavbar">
         <form class="d-flex mx-lg-auto my-2 my-lg-0" role="search">
-          <input
-            class="form-control me-2"
-            type="search"
-            placeholder="Search"
-            aria-label="Search"
-          />
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
           <button class="btn btn-light" type="submit">Search</button>
         </form>
         <ul class="navbar-nav ms-lg-auto mb-2 mb-lg-0">
           <li class="nav-item">
-            <a class="nav-link" href="Homescreen.html">Home</a>
+            <a class="nav-link" href="index.html">Home</a>
           </li>
           <li class="nav-item">
             <a class="nav-link" href="#">Notifications</a>
@@ -111,11 +106,7 @@
           />
         </div>
         <div class="col-12 col-lg-4">
-          <button
-            class="btn btn-primary btn-lg w-100"
-            id="searchBtn"
-            type="button"
-          >
+          <button class="btn btn-primary btn-lg w-100" id="searchBtn" type="button">
             Search
           </button>
         </div>
@@ -203,78 +194,15 @@
 
   <script>
     const products = [
-      {
-        id: 1,
-        title: "Wireless Headphones",
-        category: "electronics",
-        price: 79.99,
-        image: "https://via.placeholder.com/300x200?text=Wireless+Headphones",
-        rating: 4.5,
-      },
-      {
-        id: 2,
-        title: "Programming in Python",
-        category: "books",
-        price: 29.99,
-        image: "https://via.placeholder.com/300x200?text=Python+Book",
-        rating: 4.8,
-      },
-      {
-        id: 3,
-        title: "Cotton T-Shirt",
-        category: "clothing",
-        price: 19.99,
-        image: "https://via.placeholder.com/300x200?text=T-Shirt",
-        rating: 4.2,
-      },
-      {
-        id: 4,
-        title: "Desk Lamp",
-        category: "home",
-        price: 45.99,
-        image: "https://via.placeholder.com/300x200?text=Desk+Lamp",
-        rating: 4.6,
-      },
-      {
-        id: 5,
-        title: "Smart Watch",
-        category: "electronics",
-        price: 199.99,
-        image: "https://via.placeholder.com/300x200?text=Smart+Watch",
-        rating: 4.7,
-      },
-      {
-        id: 6,
-        title: "Web Design Essentials",
-        category: "books",
-        price: 34.99,
-        image: "https://via.placeholder.com/300x200?text=Web+Design+Book",
-        rating: 4.4,
-      },
-      {
-        id: 7,
-        title: "Denim Jeans",
-        category: "clothing",
-        price: 59.99,
-        image: "https://via.placeholder.com/300x200?text=Jeans",
-        rating: 4.3,
-      },
-      {
-        id: 8,
-        title: "Plant Pot Set",
-        category: "home",
-        price: 24.99,
-        image: "https://via.placeholder.com/300x200?text=Plant+Pots",
-        rating: 4.1,
-      },
-      {
-        id: 9,
-        title: "USB-C Cable",
-        category: "electronics",
-        price: 12.99,
-        image: "https://via.placeholder.com/300x200?text=USB+Cable",
-        rating: 4.5,
-      },
+      { id: 1, title: "Wireless Headphones", category: "electronics", price: 79.99, image: "https://via.placeholder.com/300x200?text=Wireless+Headphones", rating: 4.5 },
+      { id: 2, title: "Programming in Python", category: "books", price: 29.99, image: "https://via.placeholder.com/300x200?text=Python+Book", rating: 4.8 },
+      { id: 3, title: "Cotton T-Shirt", category: "clothing", price: 19.99, image: "https://via.placeholder.com/300x200?text=T-Shirt", rating: 4.2 },
+      { id: 4, title: "Desk Lamp", category: "home", price: 45.99, image: "https://via.placeholder.com/300x200?text=Desk+Lamp", rating: 4.6 },
+      { id: 5, title: "Smart Watch", category: "electronics", price: 199.99, image: "https://via.placeholder.com/300x200?text=Smart+Watch", rating: 4.7 },
+      { id: 6, title: "Web Design Essentials", category: "books", price: 34.99, image: "https://via.placeholder.com/300x200?text=Web+Design+Book", rating: 4.4 },
+      { id: 7, title: "Denim Jeans", category: "clothing", price: 59.99, image: "https://via.placeholder.com/300x200?text=Jeans", rating: 4.3 },
+      { id: 8, title: "Plant Pot Set", category: "home", price: 24.99, image: "https://via.placeholder.com/300x200?text=Plant+Pots", rating: 4.1 },
+      { id: 9, title: "USB-C Cable", category: "electronics", price: 12.99, image: "https://via.placeholder.com/300x200?text=USB+Cable", rating: 4.5 }
     ];
 
     function renderProducts(filteredProducts) {
@@ -352,35 +280,19 @@
       renderProducts(filteredProducts);
     }
 
-    document
-      .querySelectorAll(".category-filter")
-      .forEach((el) => el.addEventListener("change", applyFilters));
+    document.querySelectorAll(".category-filter").forEach((el) => el.addEventListener("change", applyFilters));
+    document.querySelectorAll(".price-filter").forEach((el) => el.addEventListener("change", applyFilters));
+    document.getElementById("searchBtn").addEventListener("click", applyFilters);
+    document.getElementById("searchInput").addEventListener("keyup", applyFilters);
 
-    document
-      .querySelectorAll(".price-filter")
-      .forEach((el) => el.addEventListener("change", applyFilters));
-
-    document
-      .getElementById("searchBtn")
-      .addEventListener("click", applyFilters);
-
-    document
-      .getElementById("searchInput")
-      .addEventListener("keyup", applyFilters);
-
-    document
-      .getElementById("clearFiltersBtn")
-      .addEventListener("click", () => {
-        document
-          .querySelectorAll(".category-filter")
-          .forEach((el) => (el.checked = false));
-        document.getElementById("price-all").checked = true;
-        document.getElementById("searchInput").value = "";
-        applyFilters();
-      });
+    document.getElementById("clearFiltersBtn").addEventListener("click", () => {
+      document.querySelectorAll(".category-filter").forEach((el) => (el.checked = false));
+      document.getElementById("price-all").checked = true;
+      document.getElementById("searchInput").value = "";
+      applyFilters();
+    });
 
     renderProducts(products);
   </script>
-
 </body>
 </html>
