@@ -30,4 +30,4 @@ Yes, I used an AI tool to speed up implementation and verify Bootstrap patterns.
 
 ## 5. Live Site Link
 *Provide the GitHub Pages link to the specific page(s) you built.*
-* **Live URL:** https://github.com/VCU-257/ugly-build-with-bootstrap-group-15
+* **Live URL:** 
