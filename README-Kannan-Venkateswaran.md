@@ -29,4 +29,4 @@ Yes, I used an AI tool to speed up implementation and verify Bootstrap patterns.
 * **How it helped & What I learned:** It suggested the breakpoint/class structure (`col-12 col-md-6`, `flex-column flex-sm-row`) and a simple event-listener pattern for button feedback. I validated the behavior manually in browser responsive mode and confirmed each class/JS line before finalizing.
 
 ## 5. Live Site Link
-* **Live URL:** https://github.com/VCU-257/ugly-build-with-bootstrap-group-15/blob/main/products.html
+* **Live URL:** https://vcu-257.github.io/ugly-build-with-bootstrap-group-15/products.html

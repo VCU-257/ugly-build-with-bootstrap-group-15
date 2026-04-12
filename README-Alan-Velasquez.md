@@ -44,4 +44,4 @@ I learned how to use the Bootstrap navbar, grid system, cards, buttons, and form
 I made sure I understood the code by comparing it to Table 1 and checking that each part matched the required Bootstrap components.
 
 ## 5. Live Site Link
-* **Live URL:** https://github.com/VCU-257/ugly-build-with-bootstrap-group-15/blob/main/Homescreen.html
+* **Live URL:** https://vcu-257.github.io/ugly-build-with-bootstrap-group-15/

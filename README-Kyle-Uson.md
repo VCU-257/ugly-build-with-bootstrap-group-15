@@ -37,7 +37,7 @@ ChatGPT helped me understand how to structure Bootstrap components correctly and
 
 ## 5. Live Site Link
 **Live URL:** 
-https://github.com/VCU-257/ugly-build-with-bootstrap-group-15/blob/main/cart.html
-https://github.com/VCU-257/ugly-build-with-bootstrap-group-15/blob/main/login.html
-https://github.com/VCU-257/ugly-build-with-bootstrap-group-15/blob/main/payment.html
-https://github.com/VCU-257/ugly-build-with-bootstrap-group-15/blob/main/payment-validation.html
+https://vcu-257.github.io/ugly-build-with-bootstrap-group-15/cart.html
+https://vcu-257.github.io/ugly-build-with-bootstrap-group-15/login.html
+https://vcu-257.github.io/ugly-build-with-bootstrap-group-15/payment.html
+https://vcu-257.github.io/ugly-build-with-bootstrap-group-15/payment-validation.html
