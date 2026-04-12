@@ -9,6 +9,8 @@ The parts I worked on were:
 - the **top listings section**
 - the **footer links/buttons** for Help, Contact, About, and Terms
 
+I also worked on making each of the HTMLs properly link to each other, as well a fixing problems.
+
 ## 2. Bootstrap Implementation
 I followed the plan from **Table 1** for my assigned parts.
 
