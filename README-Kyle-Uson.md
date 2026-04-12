@@ -36,4 +36,8 @@ I used ChatGPT to help guide me when I got stuck, but made sure I understood the
 ChatGPT helped me understand how to structure Bootstrap components correctly and how to connect pages using links and form actions. It also helped me debug my HTML code when I had issues with missing tags. I learned how important proper HTML structure is and how Bootstrap components work together to build a page.
 
 ## 5. Live Site Link
-**Live URL:** [Insert Link Here]
+**Live URL:** 
+https://github.com/VCU-257/ugly-build-with-bootstrap-group-15/blob/main/cart.html
+https://github.com/VCU-257/ugly-build-with-bootstrap-group-15/blob/main/login.html
+https://github.com/VCU-257/ugly-build-with-bootstrap-group-15/blob/main/payment.html
+https://github.com/VCU-257/ugly-build-with-bootstrap-group-15/blob/main/payment-validation.html

@@ -35,5 +35,4 @@ Also handled responsive filter visibility: hidden on mobile behind collapsible b
 **What I learned:** Multi-breakpoint classes (col-12/col-md-6/col-lg-4) are essential for responsive layouts. Tested by resizing browser, clicking all filters, and verifying search updates the grid correctly.
 
 ## 5. Live Site Link
-*Provide the GitHub Pages link to the specific page(s) you built.*
-* **Live URL:** [Insert Link Here]
+* **Live URL:** https://github.com/VCU-257/ugly-build-with-bootstrap-group-15/blob/main/search_browse_listings.html
